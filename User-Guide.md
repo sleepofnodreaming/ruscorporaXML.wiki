@@ -6,13 +6,12 @@ There are two scenarios of the use of the program. If a query is relatively simp
 
 On opening the program, you should see the following:
 
-```corpora: main, dialect
-
+```
+corpora: main, dialect
 lex: {"прихлебывая"}
-
 distfrom: 1 distto: 1
-
-lex: {пиво} semflags: {}```
+lex: {пиво} semflags: {}
+```
 
 Let's study the query language through this example.
 
