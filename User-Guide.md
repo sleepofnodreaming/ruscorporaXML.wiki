@@ -41,3 +41,6 @@ semflags: {}
 ```
 
 Generally, a bracketed text except for the field `semflags` should be exactly the same as if you used the web version of RNC.
+
+# Getting the output by a raw URL
+If your needs are too complex to be covered with the query language described above you can use a URL of the first search page of the RNC web version as a query. Just copy it to the second window and choose some additional settings on a panel on the left. (Note that that some setting available if you use the main tab cannot go here as they may contradict the main query).
