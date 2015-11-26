@@ -29,10 +29,15 @@ As you can see, the program cannot work with a syntactic and a multimedia corpus
 
 The next line is `lex: {"прихлебывая"}`. It obviously represents a word; what's less obvious, it represents a group of search fields concerning a word in a corpus. A line `lex: {пиво} semflags: {}` is also a word -- with another set of parameters specified.
 
-Thus, a word line if equivalent to a word frame on the RNC search page. You can combine fields in an arbitrary order, but do not forget to separate them with commas. Available fields are: 
+Thus, a word line if equivalent to a word frame on the RNC search page. You can combine fields in an arbitrary order, but do not forget to separate them with commas. Empty fields do not affect anything. Available fields are: 
 
+```
 lex: {here should be specified a lemma you are looking for, or, if quoted, a wordform}
 gr: {list grammatical tags just the same way you do in on the RNC web site}
-add: {}
-form: {}
+add: {...}
+form: {...}
+sem: {...}
 semflags: {}
+```
+
+Generally, a bracketed text except for the field `semflags` should be exactly the same as if you used the web version of RNC.
